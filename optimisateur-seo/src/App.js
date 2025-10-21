@@ -190,10 +190,11 @@ ${paragrapheResume}
 
             {/* Champ 3 */}
             <div className="mb-5">
-              <label className="block text-sm font-semibold text-gray-700 mb-2">
+              <label htmlFor="tonalite-select" className="block text-sm font-semibold text-gray-700 mb-2">
                 3. Tonalité Souhaitée
               </label>
               <select
+                id="tonalite-select"
                 className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-purple-500 focus:outline-none transition"
                 value={tonalite}
                 onChange={(e) => setTonalite(e.target.value)}
