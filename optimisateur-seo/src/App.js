@@ -128,22 +128,24 @@ ${paragrapheResume}
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 p-6">
-      <div className="max-w-6xl mx-auto">
+    <div className="min-h-screen bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 p-4 lg:p-6">
+      <div className="max-w-7xl mx-auto">
         {/* En-tête */}
-        <div className="bg-white rounded-2xl shadow-2xl p-8 mb-6">
-          <div className="flex items-center gap-3 mb-2">
-            <Zap className="w-10 h-10 text-orange-500" />
-            <h1 className="text-4xl font-bold text-gray-800">Optimisateur Express</h1>
+        <div className="bg-white rounded-2xl shadow-2xl p-6 lg:p-8 mb-6">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:gap-4 mb-2">
+            <Zap className="w-12 h-12 text-orange-500 mb-2 sm:mb-0" />
+            <div>
+              <h1 className="text-3xl lg:text-4xl font-bold text-gray-800">Optimisateur Express</h1>
+              <p className="text-gray-600 text-base lg:text-lg">Accélérez l'optimisation de vos fiches produits e-commerce</p>
+            </div>
           </div>
-          <p className="text-gray-600 text-lg">Accélérez l'optimisation de vos fiches produits e-commerce</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* Colonne de gauche - Formulaire */}
-          <div className="bg-white rounded-2xl shadow-2xl p-6">
-            <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2">
-              <TrendingUp className="w-6 h-6 text-purple-600" />
+          <div className="bg-white rounded-2xl shadow-2xl p-6 lg:p-8">
+            <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+              <TrendingUp className="w-7 h-7 text-purple-600" />
               Données d'entrée
             </h2>
 
@@ -253,21 +255,21 @@ ${paragrapheResume}
           </div>
 
           {/* Colonne de droite - Résultat */}
-          <div className="bg-white rounded-2xl shadow-2xl p-6">
-            <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2">
-              <Check className="w-6 h-6 text-green-600" />
+          <div className="bg-white rounded-2xl shadow-2xl p-6 lg:p-8">
+            <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+              <Check className="w-7 h-7 text-green-600" />
               Résultat Optimisé
             </h2>
 
             {resultatFinal ? (
               <>
-                <div className="bg-gray-50 rounded-lg p-6 mb-4 font-mono text-sm whitespace-pre-wrap border-2 border-gray-200 max-h-96 overflow-y-auto">
+                <div className="bg-gray-50 rounded-lg p-4 lg:p-6 mb-4 font-mono text-sm whitespace-pre-wrap border-2 border-gray-200 max-h-[28rem] overflow-y-auto">
                   {resultatFinal}
                 </div>
 
                 <button
                   onClick={handleCopy}
-                  className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold py-4 px-6 rounded-lg hover:from-purple-700 hover:to-pink-700 transition flex items-center justify-center gap-2 shadow-lg"
+                  className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold py-3 px-5 lg:py-4 lg:px-6 rounded-lg hover:from-purple-700 hover:to-pink-700 transition flex items-center justify-center gap-2 shadow-lg text-base lg:text-lg"
                 >
                   {copied ? (
                     <>
@@ -282,16 +284,16 @@ ${paragrapheResume}
                   )}
                 </button>
 
-                <div className="mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
-                  <p className="text-xs text-blue-800">
+                <div className="mt-4 p-3 lg:p-4 bg-blue-50 rounded-lg border border-blue-200">
+                  <p className="text-xs lg:text-sm text-blue-800">
                     <strong>💡 Astuce:</strong> Copiez ce résultat et utilisez-le comme base pour votre copywriting créatif !
                   </p>
                 </div>
               </>
             ) : (
-              <div className="bg-gray-50 rounded-lg p-12 text-center border-2 border-dashed border-gray-300">
+              <div className="bg-gray-50 rounded-lg p-8 lg:p-12 text-center border-2 border-dashed border-gray-300 flex flex-col justify-center items-center h-full min-h-[20rem]">
                 <Zap className="w-16 h-16 text-gray-400 mx-auto mb-4" />
-                <p className="text-gray-500">Remplissez les champs pour voir le résultat optimisé</p>
+                <p className="text-gray-500 text-base lg:text-lg">Remplissez les champs pour voir le résultat optimisé</p>
               </div>
             )}
           </div>
